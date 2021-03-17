@@ -7,6 +7,8 @@ application工程里需要声明类继承自AppGlideModule,该类有注解@Glide
 
 注解处理相关资料
 
+[Java官方注解教程](https://docs.oracle.com/javase/tutorial/java/annotations/basics.html)
+
 [AndroidStudio里注解处理十步指南](https://stablekernel.com/article/the-10-step-guide-to-annotation-processing-in-android-studio/)
 
 [Annotation Processing101](https://hannesdorfmann.com/annotation-processing/annotationprocessing101/)
