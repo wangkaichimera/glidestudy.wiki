@@ -16,3 +16,21 @@ application工程里需要声明类继承自AppGlideModule,该类有注解@Glide
 
 [Annotation Processing101](https://hannesdorfmann.com/annotation-processing/annotationprocessing101/)
 
+### 1.2 Glide加载图片相关流程和源码分析
+
+[Glide源码分析（一），基本加载代码流程](https://blog.csdn.net/nbsp22/article/details/80666592)
+
+[Glide源码分析（二），基本加载类图介绍](https://blog.csdn.net/nbsp22/article/details/80666536)
+
+[Glide源码分析（三），Engine加载资源过程](https://blog.csdn.net/nbsp22/article/details/80666481)
+
+[Glide源码分析（四），DecodeJob执行过程](https://blog.csdn.net/nbsp22/article/details/80666414)
+
+[Glide源码分析（五），EngineJob与DecodeJob代码详细加载过程](https://blog.csdn.net/nbsp22/article/details/80666341)
+
+[Glide源码分析（六），缓存架构、存取命中分析](https://blog.csdn.net/nbsp22/article/details/80666291)
+
+[Glide源码分析（七），总纲思路梳理](https://blog.csdn.net/nbsp22/article/details/80666090)
+
+[Glide源码分析（八），Glide的自定义模块扩展与实践](https://blog.csdn.net/nbsp22/article/details/80651423)
+
